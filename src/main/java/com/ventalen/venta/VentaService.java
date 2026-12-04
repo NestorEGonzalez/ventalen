@@ -110,4 +110,12 @@ public class VentaService {
         ven.pagar();
         return ventaRepository.save(ven);
     }
+
+    @Transactional
+    public void eliminar(Long id) {
+        if (!ventaRepository.existsById(id)) {
+            throw new ErrorVentaInexistente(id);
+        }
+        ventaRepository.deleteById(id);
+    }
 }

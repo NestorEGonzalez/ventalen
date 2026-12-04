@@ -24,6 +24,7 @@ public class SecurityConfig {
     private final JwtAuthFilter jwtAuthFilter; // filtro personalizado que valida el token JWT en cada request
     private final static String URL = "/ventalen/**";
     private final static String ADMIN = "ADMIN";
+    private final static String USER = "USER";
 
     public SecurityConfig(UserDetailsServiceImpl userDetailsService, JwtAuthFilter jwtAuthFilter){
         this.userDetailsService = userDetailsService;
@@ -42,7 +43,7 @@ public class SecurityConfig {
                     .requestMatchers(HttpMethod.POST, "/auth/register").hasRole(ADMIN)
                     .requestMatchers(HttpMethod.POST, "/auth/change-password").authenticated()
                     .requestMatchers(HttpMethod.GET, URL).permitAll()
-                    .requestMatchers(HttpMethod.POST, URL).hasRole(ADMIN)
+                    .requestMatchers(HttpMethod.POST, URL).hasAnyRole(USER, ADMIN)
                     .requestMatchers(HttpMethod.PATCH, URL).hasRole(ADMIN)
                     .requestMatchers(HttpMethod.DELETE, URL).hasRole(ADMIN)
                     .anyRequest().authenticated() //cualquier otro endpoint, requiere autenticacion. 

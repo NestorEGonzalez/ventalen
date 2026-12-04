@@ -3,10 +3,12 @@
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/proveedor/ProveedorServiceTestIT.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/cliente/ClienteServiceTestIT.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/categoria/CategoriaControllerTestIT.java
+/home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/stock/StockControllerTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/ingreso/IngresoServiceTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/venta/VentaControllerTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/venta/VentaServiceTestIT.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/cliente/ClienteServiceTest.java
+/home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/motivo/MotivoControllerTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/ingreso/IngresoServiceTestIT.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/proveedor/ProveedorServiceTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/cliente/ClienteControllerTest.java
@@ -18,6 +20,7 @@
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/proveedor/ProveedorControllerTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/ajuste/AjusteStockControllerTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/ingreso/IngresoControllerTest.java
+/home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/producto/ProductoControllerTest.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/ajuste/AjusteStockServiceTestIT.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/proveedor/ProveedorControllerTestIT.java
 /home/fido/Documentos/ProyectosPersonales/ventalen/src/test/java/com/ventalen/categoria/CategoriaControllerTest.java

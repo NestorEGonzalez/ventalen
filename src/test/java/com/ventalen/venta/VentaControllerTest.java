@@ -7,6 +7,7 @@ import static org.mockito.ArgumentMatchers.anyLong;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.when;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.header;
@@ -193,5 +194,19 @@ class VentaControllerTest {
                 .andExpect(jsonPath("$.id").value(requestResponse.id()))
                 .andExpect(jsonPath("$.pagado").value(true));
 }
+
+    @Test
+    void test09_sePuedeBorrarUnaVenta() throws Exception {
+        mockMvc.perform(delete(URL + "/1"))
+                .andExpect(status().isNoContent());
+    }
+
+    @Test
+    void test10_noSePuedeBorrarUnaVentaInexistente() throws Exception {
+        doThrow(new ErrorVentaInexistente(99L)).when(ventaService).eliminar(99L);
+
+        mockMvc.perform(delete(URL + "/99"))
+                .andExpect(status().isNotFound());
+    }
 
 }

@@ -7,8 +7,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-11-17T09:42:23-0300",
-    comments = "version: 1.5.5.Final, compiler: javac, environment: Java 21.0.13 (Debian)"
+    date = "2026-12-04T15:47:17-0300",
+    comments = "version: 1.5.5.Final, compiler: javac, environment: Java 21.0.13.1 (Debian)"
 )
 @Component
 public class ClienteMapperImpl implements ClienteMapper {
