@@ -1,1 +1,0 @@
-Revisar que se puedan borrar las entidades solo por un admin y un user puede crear
